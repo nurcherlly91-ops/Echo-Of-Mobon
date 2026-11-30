@@ -24,3 +24,18 @@
 .abar-radio-shell audio{width:100%;margin-top:12px}
 @media(max-width:680px){.abar-radio-content{grid-template-columns:1fr}.abar-radio-programs{grid-template-columns:1fr 1fr}.abar-radio-shell{padding:17px;border-radius:22px}.abar-radio-player{padding:17px}}
 @media(max-width:370px){.abar-radio-programs{grid-template-columns:1fr}}
+
+/* ABAR Radio live-player controls */
+.abar-radio-controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.abar-radio-reconnect{margin-top:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#f5f8f3;border-radius:13px;padding:12px 16px;font-weight:750;cursor:pointer}
+.abar-radio-player audio{display:block;width:100%;min-height:42px;margin:12px 0;accent-color:#80e0c5}
+.abar-radio-volume{display:block;margin-top:12px;color:#d5e9e5;font-size:.85rem}
+.abar-radio-player input[type=range]{display:block;width:100%;margin:8px 0}
+.abar-radio-hint{margin:10px 0!important;font-size:.84rem!important;color:#cce3df!important;line-height:1.5}
+.abar-radio-config{margin-top:14px;padding:12px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(0,0,0,.13)}
+.abar-radio-config summary{cursor:pointer;font-weight:800;color:#eaf6f2}
+.abar-radio-config p{font-size:.82rem;color:#d2e7e3;margin:10px 0}
+.abar-radio-config input[type=url]{width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid #d7ded9;background:#fff;color:#182c30;margin-top:8px}
+.abar-radio-config button{margin-top:8px}
+.abar-radio-play{white-space:normal}
+@media(max-width:680px){.abar-radio-controls>*{flex:1;min-width:130px}.abar-radio-config input[type=url]{font-size:16px}}
