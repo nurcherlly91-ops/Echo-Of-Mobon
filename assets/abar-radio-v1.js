@@ -31,8 +31,10 @@
             <input id="abarRadioVolume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume radio">
             <p id="abarRadioHint" class="abar-radio-hint">Masukkan URL stream radio pada konfigurasi di bawah. Anda juga dapat mencoba sinyal audio untuk memastikan pemutar berfungsi.</p>
             <button id="abarRadioTest" class="abar-radio-reconnect" type="button">♫ Uji suara pemutar</button>
-            <details class="abar-radio-config"><summary>⚙️ Konfigurasi sumber streaming</summary>
-              <p>Alamat ini tersimpan hanya di browser/perangkat ini. Untuk seluruh pengunjung, stream perlu dipasang sebagai konfigurasi situs.</p>
+            <details class="abar-radio-config"><summary>⚙️ Konfigurasi & mulai siaran</summary>
+              <p><b>Belum ada penyedia streaming terhubung.</b> Buat server radio terlebih dahulu, lalu masukkan URL stream HTTPS pada kolom ini. Untuk opsi awal gratis, MyRadioStream menyediakan server Shoutcast gratis, tetapi akun gratis memiliki batas dan stream terkunci pada player/halaman layanan—tidak tersedia URL stream langsung untuk player Echo of Mobon.</p>
+              <a class="abar-radio-host-link" href="https://myradiostream.com/register" target="_blank" rel="noopener noreferrer">📻 Daftar Hosting Radio Gratis</a>
+              <p>Alamat stream yang Anda masukkan tersimpan hanya di browser/perangkat ini. Untuk seluruh pengunjung, sumber streaming perlu dipasang sebagai konfigurasi situs.</p>
               <input id="abarRadioStreamUrl" type="url" inputmode="url" placeholder="https://alamat-stream-radio/live.mp3">
               <div class="abar-radio-controls"><button id="abarRadioSave" class="abar-radio-play" type="button">Simpan alamat</button><button id="abarRadioClear" class="abar-radio-reconnect" type="button">Hapus</button></div>
             </details>
