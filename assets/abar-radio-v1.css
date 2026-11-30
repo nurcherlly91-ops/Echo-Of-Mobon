@@ -1,0 +1,26 @@
+/* ABAR RADIO — Echo of Mobon */
+.abar-radio-shell{position:relative;overflow:hidden;margin:28px 0;padding:clamp(18px,4vw,34px);border-radius:28px;background:linear-gradient(128deg,#102d39,#0f6670 55%,#147f7b);color:#f5f8f3;box-shadow:0 18px 45px rgba(10,44,52,.2)}
+.abar-radio-shell:before{content:"";position:absolute;right:-100px;top:-130px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.15),transparent 70%);pointer-events:none}
+.abar-radio-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.abar-radio-brand{display:flex;align-items:center;gap:12px}
+.abar-radio-mark{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;background:rgba(255,255,255,.13);font-size:29px}
+.abar-radio-kicker{font-size:.75rem;letter-spacing:.2em;font-weight:800;color:#b9e6d8}
+.abar-radio-shell h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:6px 0;color:#fff;font-family:Georgia,serif}
+.abar-radio-tagline{margin:0;color:#c9e4e2;font-size:.95rem}
+.abar-radio-live{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.2);padding:8px 12px;border-radius:30px;font-size:.8rem;font-weight:800;letter-spacing:.06em}
+.abar-radio-dot{width:8px;height:8px;border-radius:50%;background:#ffb45c;box-shadow:0 0 0 4px rgba(255,180,92,.17)}
+.abar-radio-content{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:16px;margin-top:24px}
+.abar-radio-player{background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:20px;backdrop-filter:blur(8px)}
+.abar-radio-player h3{margin:0 0 8px;color:white;font-size:1.25rem}
+.abar-radio-player p{margin:0;color:#d3e7e4;line-height:1.55}
+.abar-radio-play{margin-top:17px;border:0;border-radius:14px;padding:14px 20px;font-size:1rem;font-weight:800;color:#0e5c61;background:linear-gradient(120deg,#b9f3d5,#7ce2ca);cursor:pointer;min-height:48px}
+.abar-radio-play:disabled{opacity:.65;cursor:default}
+.abar-radio-programs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.abar-radio-program{border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:15px;background:rgba(4,26,33,.2)}
+.abar-radio-program .icon{font-size:1.4rem}
+.abar-radio-program strong{display:block;margin:6px 0;color:white}
+.abar-radio-program p{margin:0;font-size:.84rem;line-height:1.45;color:#c9e4e2}
+.abar-radio-footer{margin-top:18px;padding-top:13px;border-top:1px solid rgba(255,255,255,.17);font-size:.8rem;color:#c4e2dd}
+.abar-radio-shell audio{width:100%;margin-top:12px}
+@media(max-width:680px){.abar-radio-content{grid-template-columns:1fr}.abar-radio-programs{grid-template-columns:1fr 1fr}.abar-radio-shell{padding:17px;border-radius:22px}.abar-radio-player{padding:17px}}
+@media(max-width:370px){.abar-radio-programs{grid-template-columns:1fr}}
